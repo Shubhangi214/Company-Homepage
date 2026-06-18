@@ -7,7 +7,9 @@ body {
   color: #1f2937;
   background: #f7f9fc;
   line-height: 1.6;
-  /* Page grid: header | main | footer */
+}
+
+#root {
   display: grid;
   grid-template-rows: auto 1fr auto;
   min-height: 100vh;
@@ -84,6 +86,9 @@ nav a[aria-current="page"] {
   font-weight: 600;
   text-decoration: none;
   transition: transform .08s ease, box-shadow .2s ease, background .2s ease;
+  border: none;
+  cursor: pointer;
+  font: inherit;
 }
 .button.primary {
   background: #22c55e;
@@ -150,5 +155,3 @@ footer {
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
 .muted { color: #6b7280; }
 .center { text-align: center; }
-
-
